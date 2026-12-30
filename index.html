@@ -111,6 +111,12 @@ p { margin: 0; }
 .phead .when { color: var(--muted); }
 .pgrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 56px; align-items: start; }
 .pgrid > div { display: grid; gap: 12px; align-content: start; min-width: 0; }
+.row .eduextra { white-space: pre-line; max-width: none; }
+.leadshot { margin: 0; display: grid; gap: 10px; }
+.leadshot .frame { box-shadow: 0 18px 40px -26px rgba(30, 36, 32, .45); }
+.leadbtn { display: block; width: 100%; padding: 0; border: 0; background: #fff; cursor: zoom-in; }
+.leadbtn img { display: block; width: 100%; height: auto; aspect-ratio: 1500 / 676; object-fit: cover; object-position: top center; }
+.leadshot figcaption { color: var(--muted); font-size: .9375rem; }
 .kick2 { font-family: var(--body, inherit); font-size: .9375rem; font-weight: 700; color: var(--sage-deep); letter-spacing: 0; }
 .pgrid p { margin: 0; }
 .pgrid .tech { color: var(--muted); font-size: .9375rem; }
@@ -550,6 +556,10 @@ GPA 3.91 / 4.30</li>
     <section id="wiq">
       <article class="proj">
         <header class="phead"><h2 class="ptitle">WorkforceIQ</h2><p class="when" data-k="wiqWhen">2026 · Independent project · Fictional data</p></header>
+        <figure class="leadshot">
+          <div class="frame"><div class="frame-bar"><span>workforceiq-demo.streamlit.app</span><span data-k="leadNote">Fictional demo data</span></div><button type="button" class="leadbtn"><img src="img/wiq-2.webp" width="1500" height="734" alt="WorkforceIQ Career Exploration page comparing an employee's recorded skills with two internal roles" loading="lazy"></button></div>
+          <figcaption data-k="leadWiq"></figcaption>
+        </figure>
         <div class="pgrid">
           <div><h3 class="kick2" data-k="whyH">Why I built it</h3><p class="story" data-k="wiqWhy"></p></div>
           <div><h3 class="kick2" data-k="whatH">What it is</h3><p data-k="wiqWhat"></p><p class="tech">Python, SQL, SQLite, Streamlit</p><div class="rlinks" id="wiqLinks"></div></div>
@@ -580,6 +590,10 @@ GPA 3.91 / 4.30</li>
     <section id="rec">
       <article class="proj">
         <header class="phead"><h2 class="ptitle" data-k="recName">AI Recruiting Automation System</h2><p class="when" data-k="recWhen">Feb to Jun 2026, class project with fictional data</p></header>
+        <figure class="leadshot">
+          <div class="frame"><div class="frame-bar"><span>harper-hr-dashboard.streamlit.app</span><span data-k="leadNote">Fictional demo data</span></div><button type="button" class="leadbtn"><img src="img/rec-2.webp" width="1500" height="726" alt="Manager review page showing candidate scores, AI rationale, and auto-rejected candidates who can still be moved back" loading="lazy"></button></div>
+          <figcaption data-k="leadRec"></figcaption>
+        </figure>
         <div class="pgrid">
           <div><h3 class="kick2" data-k="whyH">Why I built it</h3><p class="story" data-k="recWhy"></p></div>
           <div><h3 class="kick2" data-k="whatH">What it is</h3><p data-k="recWhat"></p>
@@ -660,7 +674,7 @@ GPA 3.91 / 4.30</li>
         <div class="row">
           <div><h3 data-k="deltaName">Delta Electronics</h3><p class="when" data-k="deltaWhen">Talent Acquisition Intern, Jul to Dec 2025</p></div>
           <div>
-            <p data-k="deltaBody">Ran recruiting workflows in an internal HRIS for 40+ candidates a week. Helped plan and run the 2026 Campus Recruitment Campaign, including booth activities, the campaign theme and giveaways.</p>
+            <p data-k="deltaBody">Supported recruitment for more than 150 candidates a month using an internal HR information system. Helped plan and run the 2026 Campus Recruitment Campaign, including booth activities, the campaign theme and giveaways.</p>
             <p class="tech" id="exp-delta" data-k="deltaCo"></p>
           </div>
         </div>
@@ -690,6 +704,7 @@ GPA 3.91 / 4.30</li>
             <ul class="edu"><li data-k="edu1"></li><li data-k="edu2"></li><li data-k="edu3"></li></ul>
             <p class="tech" data-k="eduNote"></p>
             <p class="tech" data-k="eduCourses">Programming for Business Computing, Database Management Systems, Data Visualization with Modern Data Science, Social Statistics.</p>
+            <p class="tech eduextra" data-k="eduExtra"></p>
           </div>
         </div>
 
@@ -837,7 +852,7 @@ const I18N = {
     wf1h: "Recruiters define criteria, AI interprets résumés, and the system calculates rule-based scores. Hiring managers review the results and can reconsider candidates before rejection.",
     wf2t: "Interview Scheduling",
     wf2p: "Coordinating availability takes repeated emails.",
-    wf2h: "Candidates choose available slots, which the system verifies before booking.",
+    wf2h: "Candidates choose available slots, which the system verifies before booking. In our simulations, recruiters' hands-on scheduling time fell from about 20 minutes to 3 per interview.",
     wf3t: "Recruiting Analytics",
     wf3p: "Tracking candidate progress across stages can be difficult.",
     wf3h: "A dashboard tracks each stage, with AI-assisted summaries of recruiting patterns.",
@@ -870,7 +885,7 @@ const I18N = {
     dbName: "Food-Delivery Relational Database", dbWhen: "Five-person course project",
     dbBody: "Our team designed a 13-table MySQL database for a fictional food-delivery service, modeling restaurants, orders, and related records while minimizing data redundancy and inconsistencies. We normalized the database to third normal form (3NF), documented its structure with an entity–relationship diagram, and tested it using generated data and nine SQL queries.",
     deltaName: "Delta Electronics", deltaWhen: "Talent Acquisition Intern\nJul–Dec 2025",
-    deltaBody: "Supported recruitment for over 40 candidates weekly using an internal HR information system, including candidate tracking and interview coordination. Helped plan the 2026 campus recruitment campaign. The experience also sparked my interest in automating repetitive recruiting tasks and connecting employee development with workforce planning.",
+    deltaBody: "Supported recruitment for more than 150 candidates a month using an internal HR information system, including candidate tracking and interview coordination. Helped plan the 2026 campus recruitment campaign. The experience also sparked my interest in automating repetitive recruiting tasks and connecting employee development with workforce planning.",
     rfWhen: "IT Recruitment Intern\nJun 2024–Jan 2025",
     rfBody: "Sourced candidates for semiconductor and technology positions, translating technical job requirements into practical search and screening criteria. Generated over NT$100,000 in quarterly revenue and received recognition at the Taipei office's quarterly awards.",
     clubName: "NCCU Business Analysis Club", clubWhen: "Vice President · 2024–2025\nHR Director · 2023–2024",
@@ -880,6 +895,7 @@ const I18N = {
     eduName: "Education", eduWhen: "Sep 2021–Jun 2026",
     eduBody: "National Taiwan University. B.A. in Interdisciplinary Studies of Organizational Behavior and Decision Analytics, a self-designed program combining organizational behavior, information systems and statistics. GPA 3.91 / 4.30.",
     eduCourses: "Relevant Coursework: Programming for Business Computing · Database Management Systems · Data Visualization with Modern Data Science · Social Statistics",
+    eduExtra: "Additional Coursework:\nCalculus for Engineers I, grade A (Arizona State University)\nMathematics for Machine Learning: Linear Algebra (Imperial College London, Coursera certificate)\nData Structures (UC San Diego, Coursera certificate)",
     contactName: "Let's talk", contactBody: "I welcome conversations about information systems, human-centered technology, learning, and the responsible use of data in organizations.",
     footer: "© 2026 Te-Chi (Harper) Chen",
     close: "Close", walkHead: "See how they work", walkIntro: "Open one and scroll. All data is fictional.",
@@ -894,7 +910,10 @@ const I18N = {
     roleEmp: "Employee", roleMgr: "Hiring manager", roleHr: "HR",
     fa1: "National Taiwan University\nB.A. in Interdisciplinary Studies of Organizational Behavior and Decision Analytics\nGPA 3.91 / 4.30", fa2: "The Chi Huang Scholarship, ISSM 2026", fa3: "Only intern in RecruitFirst's Taipei office above NTD 100K in a quarter",
     hoodHead: "Design decisions", hoodLead: "Why WorkforceIQ works the way it does.",
-    k1: "Privacy", k2: "Explainability", k3: "Data Integrity",
+    leadNote: "Fictional demo data",
+    leadWiq: "An employee compares recorded skills with internal roles. Skills with no record are counted separately from skills to develop.",
+    leadRec: "The hiring manager reviews each score and its reasons, chooses whom to invite, and can move auto-rejected candidates back.",
+    k1: "Privacy", k2: "Explainability", k3: "Missing Data",
     d1t: "Employees control who sees their career interests", d1b: "Exploring another role can be sensitive. Career interests are private by default, and employees decide whether to share their interest with the hiring managers for each specific role.",
     d2t: "Rules you can understand, not a black box", d2b: "Skill Match scores and readiness labels are based on visible skill requirements and defined rules. Employees and hiring managers can see how results are calculated rather than relying on unexplained recommendations.",
     d3t: "Missing skill records are not treated as missing abilities", d3b: "When an employee's skill proficiency is not recorded, the system labels it \"Not recorded\" and never counts it as a skill gap. It still counts as 0 in the Skill Match score, so the app says when a score may understate someone's fit.",
@@ -925,7 +944,7 @@ const I18N = {
       p_rec: ["Recruiting Automation", "A four-person course prototype that automates repetitive recruiting tasks. Recruiters define criteria, Gemini interprets résumé information, and software calculates rule-based scores. Managers retain review authority, while candidates can book interviews."],
       p_db: ["Delivery Database", "A five-person course project designing a 13-table, 3NF MySQL database for a fictional food-delivery service. I helped define business rules and wrote queries at three difficulty levels."],
       r_issm: ["ISSM Research", "A three-stage research proposal presented at Academia Sinica’s ISSM on whether gender-signaling names affect ChatGPT résumé rewrites and subsequent hiring evaluations. Recognized with The Chi Huang Scholarship for the final presentation; no empirical results are claimed."],
-      e_delta: ["Delta Electronics", "As a talent acquisition intern, I supported recruitment for over 40 candidates weekly and helped plan the 2026 campus recruitment campaign. The experience sparked questions about recruiting automation and how training might connect to internal career opportunities."],
+      e_delta: ["Delta Electronics", "As a talent acquisition intern, I supported recruitment for more than 150 candidates a month and helped plan the 2026 campus recruitment campaign. The experience sparked questions about recruiting automation and how training might connect to internal career opportunities."],
       e_rf: ["RecruitFirst", "As an IT recruitment intern, I sourced candidates for semiconductor and technology roles and translated technical requirements into search and screening criteria. I generated over NT$100,000 in quarterly revenue."],
       e_club: ["NCCU Business Analysis Club", "I served as HR Director and then Vice President, organizing member recruitment and two career networking events. I also led a five-person team in the Member Segmentation & Retention Analysis project."],
     }
@@ -1000,7 +1019,7 @@ const I18N = {
     wf1h: "招募人員設定篩選條件，AI 協助解讀履歷，系統依規則計算分數。用人主管查看結果，並可在拒絕候選人前重新考慮。",
     wf2t: "面試排程",
     wf2p: "協調面試時間需要反覆往返信件。",
-    wf2h: "候選人選擇可預約時段，系統確認時段可用後完成預約。",
+    wf2h: "候選人選擇可預約時段，系統確認時段可用後完成預約。在團隊的模擬中，招募人員安排一場面試的操作時間，從約 20 分鐘降到約 3 分鐘。",
     wf3t: "招募分析",
     wf3p: "追蹤候選人在各招募階段的進度可能相當繁瑣。",
     wf3h: "儀表板呈現各階段招募進度，並由 AI 輔助整理招募趨勢。",
@@ -1033,7 +1052,7 @@ const I18N = {
     dbName: "外送關聯式資料庫", dbWhen: "五人課程專案",
     dbBody: "我們的團隊為一個虛構的外送服務設計了 13 張表的 MySQL 資料庫，為餐廳、訂單與相關紀錄建立模型，同時盡量減少資料重複與不一致。資料庫正規化至第三正規化（3NF），以實體關係圖（ER diagram）記錄結構，並用產生的資料與九個 SQL 查詢進行測試。",
     deltaName: "台達電子", deltaWhen: "人才招募實習生\n2025 年 7–12 月",
-    deltaBody: "使用公司內部 HR 資訊系統，每週支援超過 40 位候選人的招募流程，包括候選人追蹤與面試協調。協助規劃 2026 校園招募活動。這段經歷也讓我對自動化重複性的招募工作，以及連結員工發展與人力規劃產生興趣。",
+    deltaBody: "使用公司內部 HR 資訊系統，每月支援超過 150 位候選人的招募流程，包括候選人追蹤與面試協調。協助規劃 2026 校園招募活動。這段經歷也讓我對自動化重複性的招募工作，以及連結員工發展與人力規劃產生興趣。",
     rfWhen: "IT 招募實習生\n2024 年 6 月–2025 年 1 月",
     rfBody: "為半導體與科技職缺尋找人才，並將技術性的職缺要求轉化為實用的搜尋與篩選標準。單季創造逾新台幣 10 萬元的營收，並在台北辦公室的季度頒獎中獲得表揚。",
     clubName: "政大商業分析社", clubWhen: "副社長 · 2024–2025\n人資長 · 2023–2024",
@@ -1043,6 +1062,7 @@ const I18N = {
     eduName: "學歷", eduWhen: "2021 年 9 月–2026 年 6 月",
     eduBody: "國立臺灣大學校學士學位學程（組織行為與決策分析），為自行規劃的跨領域學位，結合組織行為、資訊系統與統計。GPA 3.91 / 4.30。",
     eduCourses: "相關課程：商業程式設計 · 資料庫管理系統 · 現代資料科學視覺化 · 社會統計",
+    eduExtra: "補充修課：\n工程微積分 I，成績 A（亞利桑那州立大學）\n機器學習數學：線性代數（倫敦帝國學院，Coursera 證書）\n資料結構（加州大學聖地牙哥分校，Coursera 證書）",
     contactName: "歡迎聯絡", contactBody: "歡迎交流資訊系統、以人為本的技術、學習，以及組織如何負責任地使用資料。",
     footer: "© 2026 Te-Chi (Harper) Chen",
     close: "關閉", walkHead: "實際操作畫面", walkIntro: "展開後往下捲動即可。所有資料皆為虛構。",
@@ -1057,7 +1077,10 @@ const I18N = {
     roleEmp: "員工", roleMgr: "用人主管", roleHr: "HR",
     fa1: "國立臺灣大學\n校學士學位學程（組織行為與決策分析）\nGPA 3.91 / 4.30", fa2: "黃紀獎學金，ISSM 2026", fa3: "RecruitFirst 台北辦公室唯一單季營收超過新台幣 10 萬元的實習生",
     hoodHead: "設計考量", hoodLead: "WorkforceIQ 為什麼是現在這個樣子。",
-    k1: "隱私", k2: "可解釋性", k3: "資料完整性",
+    leadNote: "虛構示範資料",
+    leadWiq: "員工比較自己的技能紀錄與內部職位要求。沒有紀錄的技能，會和待加強的技能分開計算。",
+    leadRec: "用人主管查看每個分數與理由，決定邀請誰面試，也可以把系統自動拒絕的候選人移回審核。",
+    k1: "隱私", k2: "可解釋性", k3: "缺漏資料",
     d1t: "員工自行決定誰能查看自己的職涯興趣", d1b: "探索其他職位可能涉及敏感的個人意願，因此職涯興趣預設不公開。員工可以針對不同職位，自行決定是否讓負責該職缺的用人主管查看。",
     d2t: "看得懂的規則，而不是黑箱", d2b: "技能符合度分數與職位準備度標籤，依據公開可見的技能要求與明確規則產生。員工與用人主管可以理解結果如何計算，而不是只能接受無法解釋的推薦。",
     d3t: "不將缺少技能紀錄視為缺乏能力", d3b: "當員工的某項技能沒有能力等級紀錄時，系統會標示為「Not recorded（未記錄）」，也不會把它算成技能落差。不過它在 Skill Match 分數中仍以 0 計算，所以系統會提醒分數可能低估了員工的適配度。",
@@ -1088,7 +1111,7 @@ const I18N = {
       p_rec: ["招募自動化", "四人課堂原型，將重複性招募流程自動化。招募人員設定條件、Gemini 協助解讀履歷，實際分數由程式依規則計算；主管保留審查權，候選人可自行預約面試。我擔任組長。"],
       p_db: ["外送資料庫", "五人課堂專案，替虛構外送平台設計符合第三正規化（3NF）的 13 表 MySQL 資料庫。我參與訂定商業規則，並撰寫三種難度的 SQL 查詢。"],
       r_issm: ["ISSM 研究", "在中央研究院 ISSM 提出的三階段研究提案，探討姓名的性別訊號是否影響 ChatGPT 改寫履歷，以及後續招募評價。期末發表獲黃紀獎學金肯定；尚無實證研究結果。"],
-      e_delta: ["台達電子", "擔任人才招募實習生，每週協助處理超過 40 位候選人的招募流程，並參與規劃 2026 年校園招募活動。這段經歷啟發我思考招募自動化，以及培訓與內部職涯機會如何連結。"],
+      e_delta: ["台達電子", "擔任人才招募實習生，每月協助處理超過 150 位候選人的招募流程，並參與規劃 2026 年校園招募活動。這段經歷啟發我思考招募自動化，以及培訓與內部職涯機會如何連結。"],
       e_rf: ["RecruitFirst", "擔任 IT 招募實習生，為半導體與科技職缺搜尋人才，將技術要求轉化為搜尋及初篩條件，單季創造超過新台幣 10 萬元營收。"],
       e_club: ["政大商業分析社", "先後擔任人資長與副社長，負責社員招募並籌辦兩場職涯交流活動，也帶領五人團隊完成會員分群與留存分析專案。"],
     }
@@ -1518,6 +1541,7 @@ const lb = document.getElementById("lb"), lbImg = document.getElementById("lbImg
 let lbFrom = null;
 function openLb(im) { lbFrom = document.activeElement; lbImg.src = im.currentSrc || im.src; lbImg.alt = im.alt; lb.hidden = false; document.getElementById("lbClose").focus(); }
 function closeLb() { lb.hidden = true; lbImg.removeAttribute("src"); if (lbFrom && lbFrom.focus) lbFrom.focus(); }
+document.querySelectorAll(".leadbtn").forEach(b => b.addEventListener("click", () => openLb(b.querySelector("img"))));
 lb.addEventListener("click", closeLb);
 document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !lb.hidden) closeLb(); });
 document.addEventListener("click", ev => {
